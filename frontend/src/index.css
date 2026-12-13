@@ -1,0 +1,169 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --bg-canvas: #070b11;
+  --bg-surface: #0d131d;
+  --bg-panel: #111824;
+  --bg-elevated: #162030;
+  --bg-hover: #1c283c;
+
+  --border-subtle: #1d283a;
+  --border-strong: #2b3b52;
+
+  --text-primary: #eef2f7;
+  --text-secondary: #9aa8ba;
+  --text-muted: #66778d;
+
+  /* Operational semantic accents */
+  --accent-primary: #38bdf8;
+  --accent-pmc: #38bdf8;
+  --accent-pcmc: #2dd4bf;
+
+  /* Flood hazard & confidence palette */
+  --hazard-riverine-verified: #0284c7;
+  --hazard-riverine-inferred: #38bdf8;
+  --hazard-riverine-uncertain: #7dd3fc;
+
+  --hazard-pluvial-verified: #7c3aed;
+  --hazard-pluvial-inferred: #a78bfa;
+  --hazard-pluvial-uncertain: #f59e0b;
+
+  /* Status colors */
+  --status-ok: #10b981;
+  --status-warn: #f59e0b;
+  --status-unavailable: #64748b;
+  --status-error: #ef4444;
+
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+button {
+  font-family: inherit;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, opacity 140ms ease;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 1px solid var(--accent-primary);
+  outline-offset: 1px;
+}
+
+.ue-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  flex-shrink: 0;
+}
+
+.ue-timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  min-width: 0;
+}
+
+@media (max-width: 1140px) {
+  .ue-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ue-timeline-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .ue-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ue-hide-sm {
+    display: none !important;
+  }
+}
+
+/* Custom thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+/* MapLibre control overrides for restrained dark geospatial look */
+.maplibregl-ctrl-group {
+  background: rgba(13, 19, 29, 0.92) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+.maplibregl-ctrl-group button {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+.maplibregl-ctrl-group button:last-child {
+  border-bottom: none !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+.maplibregl-ctrl-icon {
+  filter: invert(0.88);
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(7, 11, 17, 0.86) !important;
+  color: var(--text-secondary) !important;
+  font-size: 10.5px !important;
+  padding: 2px 6px !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: var(--accent-primary) !important;
+}
+
+.maplibregl-ctrl-scale {
+  background: rgba(7, 11, 17, 0.86) !important;
+  border-color: var(--text-secondary) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 10px !important;
+}
