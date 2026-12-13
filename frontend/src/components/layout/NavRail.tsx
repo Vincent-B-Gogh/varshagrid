@@ -93,7 +93,7 @@ export function NavRail({
                     color: "var(--text-primary)",
                   }}
                 >
-                  URBAN EYE
+                  VARSHAGRID
                 </div>
                 <div
                   className="mono"

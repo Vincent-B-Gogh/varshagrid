@@ -1,4 +1,4 @@
-# Urban Eye — Data Story
+# VarshaGrid — Data Story
 
 ### *See the water. Understand the impact.*
 
@@ -28,10 +28,10 @@ Inspecting local observations alongside municipal ward reference polygons and **
 
 ## 3. Why Civic Observations and Historical Evidence Matter
 
-Satellite snapshots miss flooding beneath trees, bridges, narrow lanes, and peak monsoon cloud cover. Urban Eye v0.1 therefore centers on two verified local evidence streams inside the Pune Command Centre:
+Satellite snapshots miss flooding beneath trees, bridges, narrow lanes, and peak monsoon cloud cover. VarshaGrid v0.1 therefore centers on two verified local evidence streams inside the Pune Command Centre:
 
 - **CivicEye (Citizen Intelligence):** Geotagged waterlogging, blocked-drain, and road-hazard reports provide street-level observations. Uploaded images are treated as untrusted inputs: sanitised, EXIF/GPS-stripped, bounded (`5 MB`, `25 MP`), and resolved against PMC/PCMC wards. CivicEye in v0.1 is a **local demonstration MVP** without authentication or RBAC.
-- **Monsoon Memory (Historical & Documentary Registry):** Past flood episodes rarely arrive as clean GPS polygons with exact timestamps. Archival reports, hydrological bulletins, and newspaper archives carry varying calendar precision (`EXACT_DATE`, `APPROXIMATE_DATE`, `DATE_RANGE`, `MONTH_YEAR`, `YEAR_ONLY`, `UNKNOWN`) and unequal institutional reliability. Urban Eye stores that uncertainty explicitly rather than inventing false dates or polygons.
+- **Monsoon Memory (Historical & Documentary Registry):** Past flood episodes rarely arrive as clean GPS polygons with exact timestamps. Archival reports, hydrological bulletins, and newspaper archives carry varying calendar precision (`EXACT_DATE`, `APPROXIMATE_DATE`, `DATE_RANGE`, `MONTH_YEAR`, `YEAR_ONLY`, `UNKNOWN`) and unequal institutional reliability. VarshaGrid stores that uncertainty explicitly rather than inventing false dates or polygons.
 
 ---
 
@@ -44,14 +44,14 @@ A civic platform fails responders if it presents rough sketches, unverified tips
 - **Two curated Pune events, zero verified footprints:**
   - `MM-PMR-2019-0001` (`4–6 August 2019 (approx.)`, `PMR`) remains **`PARTIALLY_VERIFIED`** because its 3 initial sources are secondary news reports (`The Indian Express`).
   - `MM-PMC-2024-0001` (`25 July 2024`, `PMC`) is **`VERIFIED`** based on curator review across IMD's retrospective report (`Monsoon 2024: A Report`, Chapter 6 Section 6.7), IMD's 25 July 2024 press release, and 2 corroborating *Indian Express* reports.
-  - Both events currently store **zero geographic flood footprints** because no authoritative machine-readable inundation boundary is presently bundled; Urban Eye refuses to fabricate circles or approximations to make the map look populated.
+  - Both events currently store **zero geographic flood footprints** because no authoritative machine-readable inundation boundary is presently bundled; VarshaGrid refuses to fabricate circles or approximations to make the map look populated.
 - **Synthetic simulation isolation:** Any simulated records (`is_simulated=True`) are excluded at the read-API boundary so test data cannot leak into Pune's public historical record.
 
 ---
 
 ## 5. Flood Events That Inform the Problem
 
-Three documented South Asian and Indian flood disasters shape Urban Eye's engineering priorities *(domain reference context only — Urban Eye has not analysed these events and holds no datasets or footprints for them)*:
+Three documented South Asian and Indian flood disasters shape VarshaGrid's engineering priorities *(domain reference context only — VarshaGrid has not analysed these events and holds no datasets or footprints for them)*:
 
 - **Uttarakhand, June 2013:** Extreme rainfall, flash flooding, river erosion, and landslides across steep Himalayan valleys ([NIDM *India Disaster Report 2013*](https://nidm.gov.in/PDF/pubs/India%20Disaster%20Report%202013.pdf); [Ministry of Home Affairs](https://mha.gov.in/files/documents/OB_E_2014_15_1.pdf)).
 - **Chennai, November–December 2015:** Severe urban flooding shaped by stormwater drainage bottlenecks, encroached water bodies, and municipal coordination lessons ([CAG Report No. 4 of 2017](https://www.cag.gov.in/ag2/tamil-nadu/en/audit-report/details/45722)).
@@ -61,8 +61,8 @@ Three documented South Asian and Indian flood disasters shape Urban Eye's engine
 
 ## 6. The Pune Pilot Grounding
 
-Urban Eye v0.1 begins with **Pune (PMC & PCMC)** as a grounded engineering pilot: canonical DataMeet `Pune_wards` boundary GeoJSONs (`CC BY-SA 2.5 IN`), live OSM base layers with transparent failure reporting, local-only CivicEye persistence, and a connected Monsoon Memory read API and timeline seeded with two documented historical records and zero synthetic polygons. Operational satellite flood detection (**FloodVision**) is deferred and excluded from the public v0.1 snapshot pending clean-room implementation.
+VarshaGrid v0.1 begins with **Pune (PMC & PCMC)** as a grounded engineering pilot: canonical DataMeet `Pune_wards` boundary GeoJSONs (`CC BY-SA 2.5 IN`), live OSM base layers with transparent failure reporting, local-only CivicEye persistence, and a connected Monsoon Memory read API and timeline seeded with two documented historical records and zero synthetic polygons. Operational satellite flood detection (**FloodVision**) is deferred and excluded from the public v0.1 snapshot pending clean-room implementation.
 
 ---
 
-*Urban Eye — India-first Civic Flood Intelligence & Urban Resilience Platform · Created by Vincent · Provenance and clean-snapshot scope documented in [PROJECT_PROVENANCE.md](PROJECT_PROVENANCE.md).*
+*VarshaGrid — India-first Civic Flood Intelligence & Urban Resilience Platform · Created by Vincent · Provenance and clean-snapshot scope documented in [PROJECT_PROVENANCE.md](PROJECT_PROVENANCE.md).*

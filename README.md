@@ -1,12 +1,12 @@
-# Urban Eye
+# VarshaGrid
 
 > **India-first Civic Flood Intelligence & Urban Resilience Platform**
 >
 > **See the water. Understand the impact.** · Creator attribution: **Vincent**
 
-Urban Eye is a civic flood-intelligence and urban resilience workspace focused on **Pune, Maharashtra** across the **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**. It brings together municipal ward reference boundaries, live OpenStreetMap infrastructure context, hardened citizen waterlogging reporting (**CivicEye**), and a provenance-strict historical flood registry (**Monsoon Memory**) inside one MapLibre GL Command Centre.
+VarshaGrid is a civic flood-intelligence and urban resilience workspace focused on **Pune, Maharashtra** across the **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**. It brings together municipal ward reference boundaries, live OpenStreetMap infrastructure context, hardened citizen waterlogging reporting (**CivicEye**), and a provenance-strict historical flood registry (**Monsoon Memory**) inside one MapLibre GL Command Centre.
 
-> **Local / Demo MVP Notice:** Urban Eye v0.1 is a local development and demonstration MVP (`127.0.0.1:8000` + `localhost:5173`), **not** a production deployment. Authority triage endpoints currently lack authentication and RBAC, and external map/infrastructure feeds depend on best-effort public services.
+> **Local / Demo MVP Notice:** VarshaGrid v0.1 is a local development and demonstration MVP (`127.0.0.1:8000` + `localhost:5173`), **not** a production deployment. Authority triage endpoints currently lack authentication and RBAC, and external map/infrastructure feeds depend on best-effort public services.
 
 ---
 
@@ -38,7 +38,7 @@ Urban Eye is a civic flood-intelligence and urban resilience workspace focused o
 
 ## Monsoon Memory Curated Evidence Model
 
-Urban Eye v0.1 enforces strict provenance hygiene in the Monsoon Memory registry:
+VarshaGrid v0.1 enforces strict provenance hygiene in the Monsoon Memory registry:
 
 - **Read-only public API:** Exposes `GET /api/v1/monsoon/timeline`, `/events`, `/events/{reference_code}`, and `/events/{reference_code}/footprints` scoped strictly to non-simulated, non-rejected Pune records (`city_name='Pune'`). Restricted/internal curator details, revision snapshots, and citizen PII are omitted.
 - **Curated initial dataset (`backend/seed_data/pune_historical_events.json`):**
@@ -60,7 +60,7 @@ Urban Eye v0.1 enforces strict provenance hygiene in the Monsoon Memory registry
 
 ## FloodVision Provenance & Public Snapshot Scope
 
-- **Inherited FloodLens exclusion:** Earlier commits on the development branch originated from `https://github.com/chris-netizen/floodlens`, which contains **no `LICENSE`, `COPYING`, or `NOTICE` file**. Inherited FloodLens source files, sample GeoTIFF/PNG assets, and `backend/app/floodvision_core/` (derived from `sar_flood_app.py`) carry unresolved redistribution rights and are **excluded from the clean public Urban Eye v0.1 source snapshot**.
+- **Inherited FloodLens exclusion:** Earlier commits on the development branch originated from `https://github.com/chris-netizen/floodlens`, which contains **no `LICENSE`, `COPYING`, or `NOTICE` file**. Inherited FloodLens source files, sample GeoTIFF/PNG assets, and `backend/app/floodvision_core/` (derived from `sar_flood_app.py`) carry unresolved redistribution rights and are **excluded from the clean public VarshaGrid v0.1 source snapshot**.
 - **Clean backend decoupling:** Publishable Monsoon Memory services (`backend/app/services/monsoon_validation.py`, `monsoon_service.py`) do **not** import `floodvision_core`; UTM projection lookup uses an independent clean-room `pyproj` helper (`estimate_wgs84_utm_crs_from_bounds`).
 - **Clean public dependencies:** `backend/requirements.txt` omits inherited FloodVision packages (`rasterio`, `scipy`, `scikit-image`) and retains `numpy`, `shapely`, and `pyproj` (used by `monsoon_validation.py`), alongside FastAPI, SQLAlchemy, Alembic, Pydantic, Pillow, pytest, and httpx.
 - **Copyright & public visibility:** See [Copyright & Licensing](#copyright--licensing) below. See also [PROJECT_PROVENANCE.md](PROJECT_PROVENANCE.md).
@@ -70,7 +70,7 @@ Urban Eye v0.1 enforces strict provenance hygiene in the Monsoon Memory registry
 ## Architecture & Repository Layout
 
 ```text
-urban-eye/
+varshagrid/
 ├── backend/
 │   ├── alembic/                    # Alembic config & migrations (0001 CivicEye, 0002 Monsoon Memory)
 │   ├── app/
@@ -165,15 +165,15 @@ npm --prefix frontend run build
 
 Copyright © 2026 Vincent. All rights reserved.
 
-Urban Eye v0.1.0 source code authored by Vincent is made publicly visible for **portfolio review and technical inspection**. No separate general open-source software reuse licence (such as MIT, Apache-2.0, or GPL) is granted by this repository at this time. Nothing here claims to override GitHub's platform Terms of Service regarding viewing or forking public repositories.
+VarshaGrid v0.1.0 source code authored by Vincent is made publicly visible for **portfolio review and technical inspection**. No separate general open-source software reuse licence (such as MIT, Apache-2.0, or GPL) is granted by this repository at this time. Nothing here claims to override GitHub's platform Terms of Service regarding viewing or forking public repositories.
 
-All third-party datasets, basemaps, historical source citations, and open-source software dependencies remain governed by their respective separate licences and owners (`DataMeet Trust Pune chapter` CC BY-SA 2.5 India, `OpenStreetMap contributors` ODbL 1.0, `OpenFreeMap / OpenMapTiles`, and Python/npm package licences); Urban Eye claims no ownership of those assets.
+All third-party datasets, basemaps, historical source citations, and open-source software dependencies remain governed by their respective separate licences and owners (`DataMeet Trust Pune chapter` CC BY-SA 2.5 India, `OpenStreetMap contributors` ODbL 1.0, `OpenFreeMap / OpenMapTiles`, and Python/npm package licences); VarshaGrid claims no ownership of those assets.
 
 ---
 
 ## Flood Events That Inform the Problem
 
-Three documented South Asian flood disasters inform Urban Eye's requirements *(domain context only — Urban Eye has not analysed these events and holds no datasets or footprints for them)*:
+Three documented South Asian flood disasters inform VarshaGrid's requirements *(domain context only — VarshaGrid has not analysed these events and holds no datasets or footprints for them)*:
 
 - **Uttarakhand, June 2013:** Extreme rainfall, flash flooding, river surges, and landslides across steep Himalayan terrain ([NIDM *India Disaster Report 2013*](https://nidm.gov.in/PDF/pubs/India%20Disaster%20Report%202013.pdf); [Ministry of Home Affairs](https://mha.gov.in/files/documents/OB_E_2014_15_1.pdf)).
 - **Chennai, November–December 2015:** Severe urban drainage bottlenecks, water-body encroachments, and response coordination lessons ([CAG Report No. 4 of 2017](https://www.cag.gov.in/ag2/tamil-nadu/en/audit-report/details/45722)).

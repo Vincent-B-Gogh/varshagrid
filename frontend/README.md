@@ -1,6 +1,6 @@
-# Urban Eye — Command Centre Frontend (Pune Pilot)
+# VarshaGrid — Command Centre Frontend (Pune Pilot)
 
-A React 19 + TypeScript + Vite + MapLibre GL JS interface for **Urban Eye — India-first Civic Flood Intelligence & Urban Resilience Platform** (*See the water. Understand the impact.* · Creator: **Vincent**), built for **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**.
+A React 19 + TypeScript + Vite + MapLibre GL JS interface for **VarshaGrid — India-first Civic Flood Intelligence & Urban Resilience Platform** (*See the water. Understand the impact.* · Creator: **Vincent**), built for **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**.
 
 ---
 

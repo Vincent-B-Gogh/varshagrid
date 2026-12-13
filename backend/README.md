@@ -1,4 +1,4 @@
-# Urban Eye — Pune Pilot Backend (`CivicEye` & `Monsoon Memory` Read API)
+# VarshaGrid — Pune Pilot Backend (`CivicEye` & `Monsoon Memory` Read API)
 
 > **India-first Civic Flood Intelligence & Urban Resilience Platform** — *See the water. Understand the impact.* (Creator: **Vincent**)
 

@@ -1,6 +1,6 @@
 """SQLAlchemy ORM models for the Monsoon Memory module.
 
-Defines the eight relational tables backing Urban Eye's historical flood and
+Defines the eight relational tables backing VarshaGrid's historical flood and
 environmental intelligence registry. Uses the shared ``Base`` and metadata
 naming conventions from ``app.base`` with Python-side UTC timestamp defaults.
 """

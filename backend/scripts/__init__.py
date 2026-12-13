@@ -1,1 +1,1 @@
-"""Operational CLI scripts for the Urban Eye backend."""
+"""Operational CLI scripts for the VarshaGrid backend."""

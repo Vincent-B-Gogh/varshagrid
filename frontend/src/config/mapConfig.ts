@@ -122,7 +122,7 @@ export const INITIAL_LAYER_CONFIG: MapLayerConfig[] = [
     opacity: 0.95,
     availability: "unavailable",
     statusReason: "Connecting to CivicEye local backend…",
-    provider: "Urban Eye CivicEye (SQLite Local MVP)",
+    provider: "VarshaGrid CivicEye (SQLite Local MVP)",
   },
   {
     id: "flood-riverine",

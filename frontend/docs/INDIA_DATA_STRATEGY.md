@@ -1,6 +1,6 @@
-# Urban Eye — Indian Data-Source Strategy (Pune Pilot)
+# VarshaGrid — Indian Data-Source Strategy (Pune Pilot)
 
-This document evaluates the proposed Indian geospatial, satellite, meteorological, hydrological, and civic datasets for **Urban Eye** across **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**.
+This document evaluates the proposed Indian geospatial, satellite, meteorological, hydrological, and civic datasets for **VarshaGrid** across **Pune Municipal Corporation (PMC)** and **Pimpri-Chinchwad Municipal Corporation (PCMC)**.
 
 No unverified APIs, credentials, or access permissions are assumed. Only canonical DataMeet `Pune_wards` boundary GeoJSONs (`CC BY-SA 2.5 IN`), live OpenStreetMap Overpass queries, local CivicEye storage, and curated Monsoon Memory historical citations are active in v0.1.
 

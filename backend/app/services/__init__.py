@@ -1,1 +1,1 @@
-"""Service-layer package for Urban Eye backend modules."""
+"""Service-layer package for VarshaGrid backend modules."""

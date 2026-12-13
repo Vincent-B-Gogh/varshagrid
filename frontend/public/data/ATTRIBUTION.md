@@ -14,4 +14,4 @@ These two reference municipal ward boundary files are bundled in `frontend/publi
    - **Verified SHA-256:** `69980d37cc2302d975ff58687be8ef556d9044d5f760e32ea20e2dd15d925c4c` (`168,077` bytes, exact match against canonical upstream).
    - **Licence:** Creative Commons Attribution-ShareAlike 2.5 India (**CC BY-SA 2.5 IN**).
 
-> **Licence Distinction Note:** These files originate from `datameet/Pune_wards` (**CC BY-SA 2.5 India**), distinct from DataMeet's separate `Municipal_Spatial_Data` repository (**CC BY 4.0**). Urban Eye claims no ownership of these datasets. Reference boundaries are community compilations and do not substitute for official statutory ward or Prabhag GIS layers from PMC, PCMC, or the Maharashtra State Election Commission.
+> **Licence Distinction Note:** These files originate from `datameet/Pune_wards` (**CC BY-SA 2.5 India**), distinct from DataMeet's separate `Municipal_Spatial_Data` repository (**CC BY 4.0**). VarshaGrid claims no ownership of these datasets. Reference boundaries are community compilations and do not substitute for official statutory ward or Prabhag GIS layers from PMC, PCMC, or the Maharashtra State Election Commission.

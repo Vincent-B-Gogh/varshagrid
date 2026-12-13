@@ -1,9 +1,9 @@
 {
-  "name": "urban-eye-frontend",
+  "name": "varshagrid-frontend",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Urban Eye — India-first Civic Flood Intelligence & Urban Resilience Platform. See the water. Understand the impact.",
+  "description": "VarshaGrid — India-first Civic Flood Intelligence & Urban Resilience Platform. See the water. Understand the impact.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

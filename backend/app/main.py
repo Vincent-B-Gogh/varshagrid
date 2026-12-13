@@ -26,10 +26,10 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="Urban Eye — Pune Civic Flood Intelligence MVP API",
+    title="VarshaGrid — Pune Civic Flood Intelligence MVP API",
     version="0.1.0",
     description=(
-        "Local-only MVP backend for Urban Eye (India-first Civic Flood Intelligence & "
+        "Local-only MVP backend for VarshaGrid (India-first Civic Flood Intelligence & "
         "Urban Resilience Platform — Pune PMC/PCMC pilot). Provides CivicEye citizen "
         "reporting/triage endpoints and read-only Monsoon Memory endpoints for Pune "
         "historical flood events and GeoJSON footprints. Authority write endpoints do "

@@ -1,6 +1,6 @@
 # Project Provenance & Licensing Audit Record
 
-This document records the engineering lineage, third-party data/service attributions, clean public snapshot exclusions, and licensing status of Urban Eye v0.1 (Creator: **Vincent**). **This document is an informational engineering record only; it does not grant any software licence, sublicense, or reuse permission.**
+This document records the engineering lineage, third-party data/service attributions, clean public snapshot exclusions, and licensing status of VarshaGrid v0.1 (Creator: **Vincent**). **This document is an informational engineering record only; it does not grant any software licence, sublicense, or reuse permission.**
 
 ---
 
@@ -9,13 +9,13 @@ This document records the engineering lineage, third-party data/service attribut
 - **Development Branch:** `feature/urban-eye-development`
 - **Inherited Upstream Remote (`origin`):** `https://github.com/chris-netizen/floodlens` (20 historical commits `873272e`–`cfc7cf8` authored by `chris-netizen`).
 - **Urban Eye Development Commits (`Vincent-B-Gogh`):** Branch work starting at `e9682e2`, building the React + MapLibre Command Centre frontend, CivicEye FastAPI + SQLite + Pillow sanitisation backend, Alembic schema migrations, and Monsoon Memory backend + curated Pune historical dataset.
-- **Public v0.1 Clean-History Snapshot Policy:** Because existing branch history contains unlicensed FloodLens commits and binary assets, **existing Git history must NOT be transferred** to a public Urban Eye repository. Public release must start from a fresh clean-history commit containing only verified original Urban Eye files and properly attributed third-party open data.
+- **Public v0.1 Clean-History Snapshot Policy:** Because existing branch history contains unlicensed FloodLens commits and binary assets, **existing Git history must NOT be transferred** to a public VarshaGrid repository. Public release starts from a fresh clean-history commit containing only verified original VarshaGrid files and properly attributed third-party open data.
 
 ---
 
 ## 2. Source Provenance & Clean Public Snapshot Scope
 
-### A. Original Urban Eye Code & Data *(Included in Public v0.1 Snapshot)*
+### A. Original VarshaGrid Code & Data *(Included in Public v0.1 Snapshot)*
 
 - **Backend (`backend/`):**
   - `backend/.gitignore`, `backend/README.md`, `backend/requirements.txt` *(public snapshot excludes FloodVision packages — see Section 4)*
@@ -31,9 +31,9 @@ This document records the engineering lineage, third-party data/service attribut
 
 ### B. Inherited or Derived FloodLens Material *(Deliberately Excluded from Public v0.1)*
 
-Inspection of the full upstream history confirms **no `LICENSE`, `COPYING`, `NOTICE`, or inline OSS licence grant** exists in `chris-netizen/floodlens`. Because public GitHub visibility does not grant redistribution permission, default copyright applies and Urban Eye claims **no ownership** of this code.
+Inspection of the full upstream history confirms **no `LICENSE`, `COPYING`, `NOTICE`, or inline OSS licence grant** exists in `chris-netizen/floodlens`. Because public GitHub visibility does not grant redistribution permission, default copyright applies and VarshaGrid claims **no ownership** of this code.
 
-Operational FloodVision is therefore **deferred**, and all inherited or derived FloodLens files are **excluded from the public Urban Eye v0.1 snapshot**:
+Operational FloodVision is therefore **deferred**, and all inherited or derived FloodLens files are **excluded from the public VarshaGrid v0.1 snapshot**:
 
 - `sar_flood_app.py`, `maiduguri_flood_exposure.py`, `streamlit_dashboard.py`
 - `sample_maiduguri_vv.tif`, `flood_lens_image.png`

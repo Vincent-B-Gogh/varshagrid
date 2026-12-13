@@ -1,4 +1,4 @@
-# Urban Eye Frontend — Architecture Report & v0.1 Integration Summary
+# VarshaGrid Frontend — Architecture Report & v0.1 Integration Summary
 
 ## 1. Implemented Architecture (v0.1 Pune Local MVP)
 

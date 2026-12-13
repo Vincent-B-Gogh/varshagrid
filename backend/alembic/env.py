@@ -1,4 +1,4 @@
-"""Alembic migration environment for Urban Eye CivicEye backend."""
+"""Alembic migration environment for VarshaGrid CivicEye backend."""
 
 from logging.config import fileConfig
 import os
