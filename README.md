@@ -12,13 +12,20 @@ VarshaGrid is a civic flood-intelligence and urban resilience workspace focused 
 
 ## Screenshots
 
-*No verified release screenshots are bundled in this source snapshot yet. Optional local captures for release review can be placed under an ignored/staging screenshots directory (for example `docs/screenshots/`) without committing user-submitted citizen photos or local SQLite data.*
+### Command Centre
+Pune geospatial workspace with PMC/PCMC boundaries, infrastructure context and historical event timeline.
 
-| View | Intended Capture |
-| :--- | :--- |
-| **Command Centre** | Pune PMC/PCMC wards, OSM base layers, CivicEye markers, and Monsoon Memory timeline |
-| **Monsoon Memory** | Standalone Monsoon Memory chronology view with 2019 & 2024 historical records and citations |
-| **CivicEye Reporting & Triage** | Hazard report drawer, ward preview, and queue status workflow |
+![VarshaGrid Command Centre](docs/screenshots/command-centre.png)
+
+### Monsoon Memory
+Historical Pune flood registry with documentary evidence, temporal records and verification status.
+
+![VarshaGrid Monsoon Memory](docs/screenshots/monsoon-memory.png)
+
+### CivicEye
+Citizen reporting and complaint-management interface.
+
+![VarshaGrid CivicEye](docs/screenshots/civiceye.png)
 
 ---
 
@@ -82,6 +89,11 @@ varshagrid/
 │   ├── scripts/seed_monsoon_events.py
 │   ├── seed_data/pune_historical_events.json
 │   └── tests/                      # Isolated tmp_path SQLite unit, security, migration & API tests
+├── docs/
+│   └── screenshots/
+│       ├── command-centre.png      # Pune Command Centre map, ward boundaries & timeline capture
+│       ├── monsoon-memory.png      # Monsoon Memory 2019 historical record & evidence inspector
+│       └── civiceye.png            # CivicEye reporting & triage workspace capture
 ├── frontend/
 │   ├── .env.example                # Keyless default OpenFreeMap + Overpass + Vite proxy settings
 │   ├── public/data/ATTRIBUTION.md  # Required DataMeet ward boundary directory (GeoJSONs gitignored)
